@@ -1,4 +1,4 @@
-This is a summary of my activities, challenges, and processes between September 13th and September 20th.
+This is Tim Chatman, team project manager, and design lead. This is a summary of my activities, challenges, and processes between September 13th and September 20th.
 
 ## Playtesting
 This week Eric and I had begun a bit of pre-release playtesting. Under my direction, Eric interviewed several of his peers within his dorm (the University Center) while I asked the residents of my dorm (The Arc) to take part in some testing. I created a shortlist of 8 simple questions to be answered by the players after playing the game. Because Eric began testing before my questionnaire was complete we are unlikely to have gotten all of the specific feedback I would have liked. Much of the feedback had the same general themes, most of the comments related to a lack of feedback when interacting with the world, clarity is lacking in the HUD, and goals are vague. However, there were other comments as well, many asking about movement and the checkpoint number. I believe the test was extremely fruitful and has effectively set our course for the week,
