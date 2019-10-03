@@ -10,8 +10,6 @@ This week the team delivered updated musical references to the sound team and th
 
 ![](https://cdn.discordapp.com/attachments/568099659034263584/624432317506650112/NewPinkyTextureWip.JPG)
 ![](https://cdn.discordapp.com/attachments/568099659034263584/624432339279151108/NewPinkyTextureWip5.JPG)
-![](https://columbiacollege.sharepoint.com/sites/DavidTestClass/Shared%20Documents/hangtime/HawkmanTextureWIP2.PNG)
-![](https://columbiacollege.sharepoint.com/sites/DavidTestClass/Shared%20Documents/hangtime/canyon_rough.jpg)
 
 ## Design
 ### Playtest results and discussion
