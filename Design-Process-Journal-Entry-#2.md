@@ -1,20 +1,38 @@
-This is Tim Chatman, team project manager, and design lead. This is a log of my activities, challenges, and processes between September 21st and September 27th.
 
 ## Summary
-I spent this sprint work mostly on the voice-over script and experimenting with shader graph. References were delivered to the sound team and the results of our recent playtest were discussed in detail on the [polish movement system issue](https://github.com/luke-goldfain/Hangtime-Prototype/issues/34). The team is making good progress and we're confident that we can deliver a decent alpha product.
+This week the team delivered updated musical references to the sound team and the results of our recent playtest were discussed in detail on the [polish movement system issue](https://github.com/luke-goldfain/Hangtime-Prototype/issues/34). The voice-over script has been completed but it could be further polished in the near future. Both character models have been completed and good progress is being made. We're confident that we can deliver a decent alpha product.
 
-## Voice-Over Script
-I was responsible for writing the scripts for the four current characters established in hangtime. Gobby the announcer, K1-55 the follow orb, Pinky, and The Songbird. The process led to me detailing the character's personality while writing down a few lines for interacts in-game. The script still has room for additions and improvements but as of right now its as detailed as we need it to be for this stage.
+## Art
+- Pinky Model Complete and Textured
+- Songbird Model low Poly
+- Environment heightmaps moved into Z brush.
+- HUD art overhaul in progress.
 
-## Playtest results and discussion
-This past week Eric and I hosted a playtest session with a total of 19 playtesters. We observed them playing and after they finished we took a few moments to ask 8 to 9 questions about the play experience. This was an early pre-alpha build so there was much to be desired, but I decided that early playtesting would have a very positive effect on our process moving forward, and we could use the testing to identify the game feel and what aspects of the game would require the most polish. The next test will be a set of multiplayer test. Because we are designing Hangtime as a competitive party game playtesting with multiple players should provide new and interesting results and details about the interactions between characters.
-  The programming lead Luke and I had a very interesting [conversation about the playtest results](https://github.com/luke-goldfain/Hangtime-Prototype/issues/34) and his feelings in regards to its outcome. We have decided to focus on pushing through remaining content and to return to polish and reevaluate the test results after the Alpha build is complete. Until then the notes will remain on file, we will try what we can and ultimately when we decide to make changes it should be with a bit more clarity. 
+## Design
+### Playtest results and discussion
+- We asked nineteen playtesters to try the game in its pre-alpha state and answer eight questions about their experience.
+- We discussed the important takeaways from the playtest here. [conversation about the playtest results.](https://github.com/luke-goldfain/Hangtime-Prototype/issues/34)
+- The Playtest results can be reviewed here. 
+- We have decided to backlog any additional feedback discussions until after the Alpha Build has been delivered.
+### VFX & Shadergraph
+- We have decided to use VFX and shaders to better polish the environment, interactable objects, and add clarity to the scene.
+- New Shaders created for Checkpoint.
+- Beginning of work for Checkpoint beacon 
+- Beginning of VFX for the sandstorm particle system.
 
-## VFX & Shadergraph
- I began working with shader graph in order to complete my remaining task for the week, I was supposed to create a beam of light for the checkpoints in the hopes of adding a bit more clarity to the objective. I was also responsible for the visual effects work we will require in-game so I am in the process of completing those assigned tasks.
+## Programming
+- Run now holds momentum and slows down over time.
+- UI scripts reworked and overhauled in progress.
+
+## Sound
+### Voice-Over Script
+- Voice-Over Script consisting of four characters Pinky, Songbird, K1-55, & Gobby.
+- Review our script here.
+### Musical Reference List
+- We would like music for several different purposes. In-game, menus and character selection. 
+- Music reference sheet can be found here.
 
 ## Team management overview
- The team seems to be fully back on track at this point in time, the artist are pushing though work while Luke and I move the project forward technically. We all seem to be on the same page about the alpha and the following two sprints should be completed with two fully modeled and animated characters.
-
-## Moving Forward to Alpha
-We have several things to see though before moving forward on the build but because we are on track to deliver a well-done product.
+- There was a concern that we may need to seek aid from an additional artist at least. The art pipeline being the slowest to progress is concerning but so long as assets are being delivered it may be far too early to worry.
+- The importance of completing the game for an Alpha release has been effectively communicated to the entire team and the team has committed to working overtime to deliver a stronger build for next week.
+- So far we are on track to be feature complete by Friday.
