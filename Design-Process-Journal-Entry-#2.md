@@ -3,10 +3,13 @@
 This week the team delivered updated musical references to the sound team and the results of our recent playtest were discussed in detail on the [polish movement system issue](https://github.com/luke-goldfain/Hangtime-Prototype/issues/34). The voice-over script has been completed but it could be further polished in the near future. Both character models have been completed and good progress is being made. We're confident that we can deliver a decent alpha product.
 
 ## Art
-- Pinky Model Complete and Textured
+- Pinky Model Complete and Textured 
 - Songbird Model low Poly
 - Environment heightmaps moved into Z brush.
 - HUD art overhaul in progress.
+
+![](https://cdn.discordapp.com/attachments/568099659034263584/624432317506650112/NewPinkyTextureWip.JPG)
+![](https://cdn.discordapp.com/attachments/568099659034263584/624432339279151108/NewPinkyTextureWip5.JPG)
 
 ## Design
 ### Playtest results and discussion
