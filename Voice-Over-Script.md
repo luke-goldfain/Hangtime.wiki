@@ -1,4 +1,4 @@
-Gobby Gobbins (Goblin Announcer)
+# Gobby Gobbins (Goblin Announcer)
 
 **Client:** NDA Interactive (Hangtime)
 
@@ -41,7 +41,7 @@ Loading into a game
 - Lets take a short break!
 - Now its time for a word from our sponsors
 
-Follow Orb K1-55
+# Follow Orb K1-55
 
 **Client:** NDA Interactive (Hangtime)
 
@@ -69,7 +69,7 @@ During race: Racers near by
 - Following the leader, the leader, the leader, following the leader wherever she may go!
 - Be careful, I bite. I may not have teeth but trust me on this one. Okay?
 
-Maeve Holloway (AKA: Pinky)
+# Maeve Holloway (AKA: Pinky)
 
 **Client:** NDA Interactive (Hangtime)
 
@@ -116,7 +116,7 @@ During Race: Picking up a powerup
 - Oh, I&#39;m just so lucky!
 - The race is on!
 
-Hawkman (AKA: Songbird)
+# Hawkman (AKA: Songbird)
 
 **Client:** NDA Interactive (Hangtime)
 
@@ -163,9 +163,9 @@ During Race: Picking up a powerup
 - This is such an exquisite piece!
 - Time for someone&#39;s curtain call!
 
-Conversation scripts
+# Conversation scripts
 
-In-game Desert Race
+## In-game Desert Race
 
 _Game starting, Camera gives wide view of the stage before zooming in on the players preparing to race._
 
