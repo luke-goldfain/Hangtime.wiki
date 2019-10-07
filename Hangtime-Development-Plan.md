@@ -46,9 +46,9 @@
 
 # Schedule
 ## Milestones
-* M1: First Playable (Due September 20th)
-* M2: Alpha/feature Complete (Due October 4th)
-* M3: Final Demo (Due October 25th)
+* **M1:** First Playable (Due September 20th)
+* **M2:** Alpha/feature Complete (Due October 4th)
+* **M3:** Final Demo (Due October 25th)
 ## Timeline
 * **Week 1:** Preproduction - Finalize the vision.
 * **Week 2:** Early Production - begin implementing and testing features. Focus on the user experience.
