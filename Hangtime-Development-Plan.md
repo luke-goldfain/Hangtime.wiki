@@ -50,11 +50,11 @@
 * M2: Alpha/feature Complete (Due October 4th)
 * M3: Final Demo (Due October 25th)
 ## Timeline
-**Week 1:** Preproduction - Finalize the vision.
-**Week 2:** Early Production - begin implementing and testing features. Focus on the user experience.
-**Week 3:** Complete First Playable - Create a build that is the game in its most basic form, broken down to only the core concepts being implemented.
-**Week 4:** Pre-Alpha Sprint - preform low information playtest and see if players can find the fun in the gameplay while focusing on getting a solid and informative gameplay loop playable.
-**Week 5:** Alpha Sprint - Complete gameplay loop for Alpha Build. All features should be implemented and working in some capacity by the end of this week. All content beyond this point should be finalized.
-**Week 6:** Polish Gameplay - This sprint will be focused on fully polishing the game's features and interactable objects.
-**Week 7:** Polish Presentation - This sprint will be focused on the game's presentation. Getting the menu's in order, cutscenes and scene transitions, as well as implementing art assets, and animations.
-**Week 8:** Bugs & Backlog - Fix any bugs, add in any late or leftover content/assets and clearing the backlog. This is the final week of work on Hangtime for the semester and all content should be finalized for the final demo due on October 25th.
+* **Week 1:** Preproduction - Finalize the vision.
+* **Week 2:** Early Production - begin implementing and testing features. Focus on the user experience.
+* **Week 3:** Complete First Playable - Create a build that is the game in its most basic form, broken down to only the core concepts being implemented.
+* **Week 4:** Pre-Alpha Sprint - preform low information playtest and see if players can find the fun in the gameplay while focusing on getting a solid and informative gameplay loop playable.
+* **Week 5:** Alpha Sprint - Complete gameplay loop for Alpha Build. All features should be implemented and working in some capacity by the end of this week. All content beyond this point should be finalized.
+* **Week 6:** Polish Gameplay - This sprint will be focused on fully polishing the game's features and interactable objects.
+* **Week 7:** Polish Presentation - This sprint will be focused on the game's presentation. Getting the menu's in order, cutscenes and scene transitions, as well as implementing art assets, and animations.
+* **Week 8:** Bugs & Backlog - Fix any bugs, add in any late or leftover content/assets and clearing the backlog. This is the final week of work on Hangtime for the semester and all content should be finalized for the final demo due on October 25th.
