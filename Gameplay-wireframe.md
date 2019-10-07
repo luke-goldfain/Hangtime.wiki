@@ -1,1 +1,1 @@
-![](file:///C:/Users/timot/Desktop/NDA%20Interactive/Hangtime-Prototype/Documentation/Hangtime%20Wireframe.jpg)
+![](https://cdn.discordapp.com/attachments/568099647520899088/630618873565282323/Hangtime20Wireframe.png)
