@@ -1,4 +1,4 @@
-
+# (09/21 - 09/27)
 ## Summary
 This week the team delivered updated musical references to the sound team and the results of our recent playtest were discussed in detail on the [polish movement system issue](https://github.com/luke-goldfain/Hangtime-Prototype/issues/34). The voice-over script has been completed but it could be further polished in the near future. Both character models have been completed and good progress is being made. We're confident that we can deliver a decent alpha product.
 
