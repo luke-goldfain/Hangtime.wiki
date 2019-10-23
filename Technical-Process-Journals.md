@@ -30,7 +30,7 @@ Two changes made to the movement system:
 
 ### Shaders
 
-I spent a little while implementing the Lightweight Render Pipeline into our project and making a neat shader for checkpoints. With that, we've finally moved away from basic spheres for the checkpoints and I have them looking real sci-fi now. The switch to LWRP will hopefully prove to be an upgrade and allow us to quickly implement shaders that make our game look unique, but I'm worried that imported assets might not mesh well with the new pipeline.
+I spent a little while implementing the Lightweight Render Pipeline into our project and making a neat shader for checkpoints. With that, we've finally moved away from basic spheres for the checkpoints and I have them looking fairly unique now. The switch to LWRP will hopefully prove to be an upgrade and allow us to quickly implement shaders that make our game look unique, but I'm worried that imported assets might not mesh well with the new pipeline.
 
 ### Multiplayer Culling Layers
 
