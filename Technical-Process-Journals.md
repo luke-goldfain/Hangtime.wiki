@@ -56,18 +56,22 @@ Unlike the last update, this one covers mostly movement polish and gameplay feel
 This section should be separated into several pieces.
 
 * **The Swing Mechanic**
+
 Swinging had a big problem that was confronted by our lead designer Tim and by our professor David. It was nearly useless and had little purpose without the existence of caves and overhangs. Every playtester, even if they experimented with it for a bit, switched back to "pull" mode and stayed there. So, I made a few technically minute but experientially important changes to how swinging worked. 
 The main one is that swinging is now omnidirectional; that is, instead of swinging the player directly downward based on a normal vector fixed to the x and z planes, the normal is calculated freely based on the player's current velocity. This way, if you use swing mode and grapple to a point to your side, you'll swing around in a horizontal arc instead of awkwardly falling downwards and swinging up in a small, pitiful, useless vertical arc.
 Another big change is the fact that the distance of the player from the point they grapple is fixed at the start of their swing. The way swinging worked before was that when the player starts the grapple, they then fall like normal until they hit their maximum grapple range, at which point the swing takes effect. I had believed that setting a maximum distance which the player must hit before they begin swinging would feel more natural, but it ended up making the mechanic that much more useless, so making the swing have a more immediate effect was clearly necessary.
 
 * **Mid-Air Jumping**
+
 Tim and I got together and racked our brains for a bit about this. Our intention for the mechanic was that it sacrificed momentum for maneuverability, so my early-on answer for that was to have the mid-air jump mostly cut and replace the player's velocity. During playtesting, however, certain players complained that jumping shouldn't cut their momentum. We had to reconcile this, and I decided to take a bit of inspiration from the game _Rocket League_ and have mid-air jumps weigh the player's current velocity more heavily. I set it up so that if the player jumps in a direction opposing their current velocity, it stops them in place, but if they jump in the same direction or perpendicular to it, their forward momentum remains while giving them a bit of extra movement. Hopefully this change will be more satisfying to players and still serve as a powerful maneuverability option.
 
 * **Air Control**
+
 This one was fun to deal with. Air control was already present, but was _very_ slight, to the point where it was completely unnoticeable past 10 mph. My initial solution was to base the amount that momentum is affected on the player's current velocity and be done with it. However, as my friend Mason demonstrated while playtesting, this resulted in the ability to travel incredibly quickly through the air by simply holding a direction. It was possible to immediately hit over 400 mph without even touching the grappling hook. I figured out that if I restricted the air control to a direction at least 70 degrees off from the player's current velocity (as well as dialing the numbers back a little), there was still satisfying air control present without the exploitability. This still may need to be tweaked, but air control should now be at a point where it is clearly useful without circumventing the use of all the other tools at the player's disposal.
 
 ### Visual Polish / Clarity
 
 * Sliding now creates dust particles behind the player. This is more for other players' benefit, making it clear that a player is sliding even if they're pretty far away.
+
 * Eric's checkpoint beacons were implemented. This makes it nearly impossible that a player might have trouble finding all the checkpoints that have been placed. Checkpoint beacons also go invisible alongside the mesh when a player hits a checkpoint.
 
