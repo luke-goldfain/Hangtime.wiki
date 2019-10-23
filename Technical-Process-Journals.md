@@ -58,7 +58,9 @@ This section should be separated into several pieces.
 * **The Swing Mechanic**
 
 Swinging had a big problem that was confronted by our lead designer Tim and by our professor David. It was nearly useless and had little purpose without the existence of caves and overhangs. Every playtester, even if they experimented with it for a bit, switched back to "pull" mode and stayed there. So, I made a few technically minute but experientially important changes to how swinging worked. 
+
 The main one is that swinging is now omnidirectional; that is, instead of swinging the player directly downward based on a normal vector fixed to the x and z planes, the normal is calculated freely based on the player's current velocity. This way, if you use swing mode and grapple to a point to your side, you'll swing around in a horizontal arc instead of awkwardly falling downwards and swinging up in a small, pitiful, useless vertical arc.
+
 Another big change is the fact that the distance of the player from the point they grapple is fixed at the start of their swing. The way swinging worked before was that when the player starts the grapple, they then fall like normal until they hit their maximum grapple range, at which point the swing takes effect. I had believed that setting a maximum distance which the player must hit before they begin swinging would feel more natural, but it ended up making the mechanic that much more useless, so making the swing have a more immediate effect was clearly necessary.
 
 * **Mid-Air Jumping**
