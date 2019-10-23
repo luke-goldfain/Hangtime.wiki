@@ -19,7 +19,7 @@ The other element I added was a supplement to the checkpoint meter, a simple ima
 
 This is a summary of what I've worked on since my last entry on Sept 19.
 
-Today was the release of our alpha build. The last couple weeks have ended up having a focus on clarity, visual polish, and ease of use. The majority of the changes here have player experience at the forefront, as playtests informed us of many issues there.
+Today was the release of our alpha build. The last couple weeks have ended up having a focus on clarity, visual polish, and ease of use. The majority of the changes here have player experience at the forefront, as playtests informed us of many issues there and we had to prepare for the big wave of playtesting today.
 
 ### Player Movement System
 
