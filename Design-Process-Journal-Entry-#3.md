@@ -14,7 +14,7 @@ This week was focused on making strides towards delivering a strong Alpha build.
 ![](https://media.discordapp.net/attachments/568099659034263584/629501484928729088/unknown.png?width=827&height=670)
 
 ## Design
-* Rewarded the HUD, changed the assets around to fit a more compact design.
+* Reworked the HUD, changed the assets around to fit a more compact design.
 * Began work on powerups but it is currently broken and will likely be fixed in the coming week.
 * Pause menu functionality in conflict with the player controller at the moment.
 * Updated all documentation and files in the GitHub wiki.
