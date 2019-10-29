@@ -12,3 +12,12 @@ This week was focused on the game's overall presentation, and what will make the
 * Added in menus for better navigation.
 
 
+## Programming
+* Fixed the bug that prevented the minimap from being visible.
+* The team programmer has been focused on fixing bugs this week and will likely remain on this focus next week.
+
+## Team Overview
+* Moving forward we intend to focus on polishing presentation, so implementation of art assets and creating all necessary visual effects will represent most of our effects.
+* We will also be putting some efforts into better optimizing the game as well. 
+
+
