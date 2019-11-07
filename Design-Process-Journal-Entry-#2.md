@@ -15,7 +15,6 @@ This week the team delivered updated musical references to the sound team and th
 ### Playtest results and discussion
 - We asked nineteen playtesters to try the game in its pre-alpha state and answer eight questions about their experience.
 - We discussed the important takeaways from the playtest here. [conversation about the playtest results.](https://github.com/luke-goldfain/Hangtime-Prototype/issues/34)
-- The Playtest results can be reviewed here. 
 - We have decided to backlog any additional feedback discussions until after the Alpha Build has been delivered.
 ### VFX & Shadergraph
 - We have decided to use VFX and shaders to better polish the environment, interactable objects, and add clarity to the scene.
@@ -29,11 +28,9 @@ This week the team delivered updated musical references to the sound team and th
 
 ## Sound
 ### Voice-Over Script
-- Voice-Over Script consisting of four characters Pinky, Songbird, K1-55, & Gobby.
-- Review our script here.
+ Voice-Over Script consisting of four characters Pinky, Songbird, K1-55, & Gobby.
 ### Musical Reference List
-- We would like music for several different purposes. In-game, menus and character selection. 
-- Music reference sheet can be found here.
+ We would like music for several different purposes. In-game, menus and character selection.
 
 ## Team management overview
 - There was a concern that we may need to seek aid from an additional artist at least. The art pipeline being the slowest to progress is concerning but so long as assets are being delivered it may be far too early to worry.
