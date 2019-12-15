@@ -8,6 +8,10 @@ The art team completed and delivered the required animations this week and they 
 
 ## Design
 We have set new priorities for the task that needs completing, and we will be focused on fixing the UI. Next, we are focusing on preparing marketing material and adding content to the Itch.io page.
+
 ## Programming
+With this final release, we have created a Mac build for players who own Mac's after we noticed that there where users interested in using that platform. Our programmer has been working on improving the movement system before final release and we will continue to improve this aspect as we iterate in the future.
 
 ## Team management overview
+Because the game is feature complete we will be posting it on Itch.io in the coming week.
+There are still some areas of the game that needs to be polished and we plan to work through the winter to get things in order.
